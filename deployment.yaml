@@ -12,7 +12,7 @@ spec:
       labels:
         app: digitalwatch
     spec:
-      containers:
+       containers:
         - name: digitalwatch
-          image: digitalwatch:1.0
-          imagePullPolicy: Never
+          image: adityadocker10/digitalwatch:latest
+          imagePullPolicy: IfNotPresent
