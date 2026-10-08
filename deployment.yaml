@@ -1,0 +1,18 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: digitalwatch
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: digitalwatch
+  template:
+    metadata:
+      labels:
+        app: digitalwatch
+    spec:
+      containers:
+        - name: digitalwatch
+          image: digitalwatch:1.0
+          imagePullPolicy: Never
